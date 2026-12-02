@@ -129,8 +129,8 @@ function checkSpelling(htmlFiles) {
   if (statExists(readme)) chunks.push(readmeCopy(readFileSync(readme, "utf8")));
 
   const result = spawnSync(
-    path.join(root, "node_modules", ".bin", "cspell"),
-    ["lint", "--no-progress", "--no-summary", "--unique", "--show-suggestions", "--no-config-search", "-c", path.join(root, ".cspell.json"), "stdin"],
+    process.execPath,
+    [path.join(root, "node_modules", ".bin", "cspell"), "lint", "--no-progress", "--no-summary", "--unique", "--show-suggestions", "--no-config-search", "-c", path.join(root, ".cspell.json"), "stdin"],
     { encoding: "utf8", input: chunks.join("\n\n") }
   );
   if (result.error || result.status !== 0) {

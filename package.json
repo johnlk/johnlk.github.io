@@ -1,9 +1,10 @@
 {
   "name": "johnkuhn-me",
   "private": true,
+  "packageManager": "bun@1.4.4",
   "description": "Checks for the johnkuhn.me static site. The site itself has no build step.",
   "scripts": {
-    "check": "node scripts/check.mjs"
+    "check": "bun scripts/check.mjs"
   },
   "devDependencies": {
     "cspell": "10.7.0",
