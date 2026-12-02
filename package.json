@@ -6,7 +6,7 @@
     "check": "node scripts/check.mjs"
   },
   "devDependencies": {
-    "cspell": "9.8.0",
+    "cspell": "10.7.0",
     "html-validate": "11.24.0"
   }
 }
