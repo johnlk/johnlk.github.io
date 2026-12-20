@@ -191,8 +191,9 @@ img {
   animation: fadeIn 0.4s ease-out backwards;
 }
 
-.projects h2 { animation-delay: 0.15s; }
-.social h2 { animation-delay: 0.4s; }
+.businesses h2 { animation-delay: 0.15s; }
+.projects h2 { animation-delay: 0.35s; }
+.social h2 { animation-delay: 0.65s; }
 
 .links-container ul {
   list-style: none;
@@ -207,16 +208,20 @@ img {
   animation: fadeIn 0.4s ease-out backwards;
 }
 
+/* Staggered entrance - Businesses */
+.businesses li:nth-child(1) { animation-delay: 0.2s; }
+.businesses li:nth-child(2) { animation-delay: 0.25s; }
+.businesses li:nth-child(3) { animation-delay: 0.3s; }
+
 /* Staggered entrance - Projects */
-.projects li:nth-child(1) { animation-delay: 0.2s; }
-.projects li:nth-child(2) { animation-delay: 0.25s; }
-.projects li:nth-child(3) { animation-delay: 0.3s; }
-.projects li:nth-child(4) { animation-delay: 0.35s; }
-.projects li:nth-child(5) { animation-delay: 0.4s; }
-.projects li:nth-child(6) { animation-delay: 0.45s; }
+.projects li:nth-child(1) { animation-delay: 0.4s; }
+.projects li:nth-child(2) { animation-delay: 0.45s; }
+.projects li:nth-child(3) { animation-delay: 0.5s; }
+.projects li:nth-child(4) { animation-delay: 0.55s; }
+.projects li:nth-child(5) { animation-delay: 0.6s; }
 
 /* Staggered entrance - Socials */
-.social li:nth-child(1) { animation-delay: 0.45s; }
+.social li:nth-child(1) { animation-delay: 0.7s; }
 
 .links-container a {
   color: inherit;
