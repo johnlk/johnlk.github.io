@@ -163,12 +163,6 @@ img {
   font-size: 1rem;
 }
 
-.quick-blurb {
-  margin-top: var(--spacing-xs);
-  color: var(--tertiary-text);
-  font-size: 1rem;
-}
-
 /* Links section */
 .links-container {
   width: min(15rem, 100%);
